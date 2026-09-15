@@ -73,7 +73,7 @@
 ###
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Xiriuu&locale=pt-br&mode=weekly&theme=github_dark&hide_border=true&border_radius=5&date_format=j%20M%5B%20Y%5D&order=3" height="150" alt="streak graph"  />
+  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=jaovinic&theme=github-dark&hide_border=true&border_radius=5&locale=pt_BR&timezone=-3&card_height=170" alt="GitHub Streak" /></a>
 </div>
 
 ###
