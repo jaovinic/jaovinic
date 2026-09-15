@@ -4,7 +4,7 @@
 
 ###
 
-<h4 align="left">Sou do Maranhão, tenho 25 anos e curso Análise e desenvolvimento de Sistemas na UEMA.<br>Trabalho como Técnico de Informática desde 2015, e atualmente atuo como Micro Empreendedor Individual.</h4>
+<h4 align="left">Sou do Maranhão, tenho 26 anos e curso Análise e desenvolvimento de Sistemas na UEMA.<br>Trabalho como Técnico de Informática desde 2015, e atualmente atuo como Micro Empreendedor Individual.</h4>
 
 ###
 
