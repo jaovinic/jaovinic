@@ -3,9 +3,12 @@
 
 ###
 
-<h4 align="left">Desenvolvedor Full Stack Jr do Maranhão, concluindo Análise e Desenvolvimento de Sistemas na UEMA (dez/2026).<br>
-Trabalho com tecnologia desde 2015 e hoje atuo como suporte técnico terceirizado (MEI) na GIPAY Tech e como desenvolvedor do sistema da Projetec, além de projetos próprios como o GEFINC.<br>
-☁️ AWS Certified Cloud Practitioner (CLF-C02) · 🎓 AWS re/Start (Escola da Nuvem)</h4>
+<h4 align="left">Desenvolvedor Full Stack Jr (Java/Angular) do Maranhão, concluindo Análise e Desenvolvimento de Sistemas na UEMA (dez/2026).<br>
+Trabalho com tecnologia desde 2015, da infraestrutura e suporte ao desenvolvimento de aplicações — uma visão de ponta a ponta: entendo do ambiente corporativo à entrega da solução completa.<br>
+Hoje atuo como suporte técnico terceirizado (MEI) na GIPAY Tech e como desenvolvedor do sistema da Projetec. Pela JV Tech, minha consultoria de TI desde 2024, entrego sistemas de gestão, software sob medida e suporte técnico para empresas de todos os tamanhos.<br>
+No backend, APIs REST com Java, Spring Boot e PostgreSQL; no frontend, interfaces dinâmicas com Angular e TypeScript. Fluxo com práticas ágeis e DevOps: Git, Docker, Jenkins, ArgoCD e Jira.<br>
+☁️ AWS Certified Cloud Practitioner (CLF-C02) · 🎓 AWS re/Start (Escola da Nuvem)<br>
+Acredito que código bom é o que resolve problema real e facilita o dia a dia das pessoas.</h4>
 
 ###
 
