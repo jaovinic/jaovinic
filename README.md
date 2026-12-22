@@ -1,10 +1,11 @@
 <h1 align="center">João Vinícius</h1>
 <img align="right" height="100" src="./XIRIUZIN.gif">
 
-
 ###
 
-<h4 align="left">Sou do Maranhão, tenho 26 anos e curso Análise e desenvolvimento de Sistemas na UEMA.<br>Trabalho como Técnico de Informática desde 2015, e atualmente atuo como Micro Empreendedor Individual.</h4>
+<h4 align="left">Desenvolvedor Full Stack Jr do Maranhão, concluindo Análise e Desenvolvimento de Sistemas na UEMA (dez/2026).<br>
+Trabalho com tecnologia desde 2015 e hoje atuo com suporte e desenvolvimento na GIPAY Tech, além de projetos próprios como o GEFINC.<br>
+☁️ AWS Certified Cloud Practitioner (CLF-C02) · 🎓 AWS re/Start (Escola da Nuvem)</h4>
 
 ###
 
@@ -17,14 +18,21 @@
   <a href="https://www.instagram.com/jaovinic/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=@jaovinic&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="24" alt="instagram logo"  />
   </a>
-  <a href="https://discord.com/channels/@xiriuu/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="24" alt="discord logo"  />
+  <a href="https://jvtech.dev.br" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=JV%20Tech&logo=googlechrome&label=&color=00A57A&logoColor=white&labelColor=&style=for-the-badge" height="24" alt="jv tech logo"  />
   </a>
   <a href="mailto:joao_vf15@outlook.com" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Outlook&logo=microsoft-outlook&label=&color=0078D4&logoColor=white&labelColor=&style=for-the-badge" height="24" alt="microsoft-outlook logo"  />
   </a>
 </div>
 
+###
+
+<h2 align="left">Projetos em destaque</h2>
+
+- **[GEFINC](https://github.com/jaovinic/gefinc)** — app de gestão financeira pessoal: Java 21, Spring Boot, Angular, PostgreSQL, Docker e Cloudflare. No ar em [app.gefinc.tech](https://app.gefinc.tech)
+- **[JV Tech](https://jvtech.dev.br)** — landing page da minha consultoria de TI, feita com Astro
+- **[AWS Flashcards](https://github.com/jaovinic/aws_flashcards)** — flashcards e simulado para certificações AWS
 
 ###
 
@@ -33,37 +41,7 @@
 ###
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=java" height="32" alt="java logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=js" height="32" alt="javascript logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=html" height="32" alt="html5 logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=css" height="32" alt="css3 logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=angular" height="32" alt="angularjs logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=c" height="32" alt="c logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=mysql" height="32" alt="mysql logo"  />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" height="32" alt="windows8 logo"  />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fedora/fedora-original.svg" height="32" alt="fedora logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=linux" height="32" alt="linux logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=git" height="32" alt="git logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=github" height="32" alt="github logo"  />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="32" alt="intellij logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=vscode" height="32" alt="vscode logo"  />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain.svg" height="32" alt="trello logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=md" height="32" alt="markdown logo"  />
+  <img src="https://skillicons.dev/icons?i=java,spring,angular,ts,js,html,css,postgres,mysql,aws,docker,linux,git,github,vscode,idea" height="32" alt="skills"  />
 </div>
 
 ###
