@@ -4,7 +4,7 @@
 ###
 
 <h4 align="left">Desenvolvedor Full Stack Jr do Maranhão, concluindo Análise e Desenvolvimento de Sistemas na UEMA (dez/2026).<br>
-Trabalho com tecnologia desde 2015 e hoje atuo como suporte técnico terceirizado (MEI) na GIPAY Tech, além de desenvolver projetos próprios como o GEFINC.<br>
+Trabalho com tecnologia desde 2015 e hoje atuo como suporte técnico terceirizado (MEI) na GIPAY Tech e como desenvolvedor do sistema da Projetec, além de projetos próprios como o GEFINC.<br>
 ☁️ AWS Certified Cloud Practitioner (CLF-C02) · 🎓 AWS re/Start (Escola da Nuvem)</h4>
 
 ###
