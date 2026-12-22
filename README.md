@@ -4,7 +4,7 @@
 ###
 
 <h4 align="left">Desenvolvedor Full Stack Jr do Maranhão, concluindo Análise e Desenvolvimento de Sistemas na UEMA (dez/2026).<br>
-Trabalho com tecnologia desde 2015 e hoje atuo com suporte e desenvolvimento na GIPAY Tech, além de projetos próprios como o GEFINC.<br>
+Trabalho com tecnologia desde 2015 e hoje atuo como suporte técnico terceirizado (MEI) na GIPAY Tech, além de desenvolver projetos próprios como o GEFINC.<br>
 ☁️ AWS Certified Cloud Practitioner (CLF-C02) · 🎓 AWS re/Start (Escola da Nuvem)</h4>
 
 ###
@@ -30,7 +30,8 @@ Trabalho com tecnologia desde 2015 e hoje atuo com suporte e desenvolvimento na 
 
 <h2 align="left">Projetos em destaque</h2>
 
-- **[GEFINC](https://github.com/jaovinic/gefinc)** — app de gestão financeira pessoal: Java 21, Spring Boot, Angular, PostgreSQL, Docker e Cloudflare. No ar em [app.gefinc.tech](https://app.gefinc.tech)
+- **[GEFINC](https://github.com/jaovinic/gefinc)** — app de gestão financeira pessoal: Java 21, Spring Boot, Angular, PostgreSQL, Docker e Cloudflare. Landing page em [gefinc.tech](https://gefinc.tech)
+- **ProRural / Projetec** — sistema de gestão para a consultoria rural Projetec, com landing page em [projetec.agr.br](https://projetec.agr.br)
 - **[JV Tech](https://jvtech.dev.br)** — landing page da minha consultoria de TI, feita com Astro
 - **[AWS Flashcards](https://github.com/jaovinic/aws_flashcards)** — flashcards e simulado para certificações AWS
 
