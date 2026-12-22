@@ -42,7 +42,7 @@ Trabalho com tecnologia desde 2015 e hoje atuo como suporte técnico terceirizad
 ###
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,angular,ts,js,html,css,postgres,mysql,aws,docker,linux,git,github,vscode,idea" height="32" alt="skills"  />
+  <img src="https://skillicons.dev/icons?i=java,spring,angular,ts,js,html,css,postgres,mysql,aws,docker,linux,git,github,vscode,idea&perline=8" height="96" alt="skills"  />
 </div>
 
 ###
